@@ -286,10 +286,37 @@ def write_prompt(path: Path, output: str) -> None:
     print(f"{path.relative_to(ROOT)}: {len(output)} chars")
 
 
+CONTEST_JUDGES = (
+    "evaluate-international-speech-contest",
+    "evaluate-humorous-speech-contest",
+    "evaluate-table-topics-contest",
+    "evaluate-evaluation-contest",
+)
+
+
+def sync_contest_guides() -> None:
+    """Bundle the same evidence and scoring rules for each standalone install."""
+    catalog_ids = {item["id"] for item in CATALOG["skills"]}
+    for skill_id in CONTEST_JUDGES:
+        if skill_id not in catalog_ids:
+            continue
+        directory = ROOT / "skills" / skill_id / "references"
+        for lang in ("en", "zh"):
+            filename = f"contest-judging.{lang}.md"
+            source = ROOT / "references" / filename
+            target = directory / filename
+            if any(path.is_symlink() for path in (source, target, directory, directory.parent, ROOT / "skills")):
+                raise ValueError(f"Unexpected symlink in contest guide paths for {skill_id}")
+            directory.mkdir(exist_ok=True)
+            guide = source.read_text(encoding="utf-8")
+            write_prompt(target, guide)
+
+
 def main() -> int:
     sync = subprocess.run([sys.executable, ROOT / "scripts/sync_toastmasters_terminology.py"])
     if sync.returncode:
         return sync.returncode
+    sync_contest_guides()
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     for item in CATALOG["skills"]:
         skill_id = item["id"]

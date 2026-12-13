@@ -1,0 +1,4 @@
+interface:
+  display_name: "International Speech Contest Practice Judge"
+  short_description: "Score my International Speech Contest rehearsal"
+  default_prompt: "Use $evaluate-international-speech-contest to assess my International Speech Contest rehearsal with evidence and a separate timing check."

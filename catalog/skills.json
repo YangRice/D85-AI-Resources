@@ -3,6 +3,102 @@
   "version": "0.1.0",
   "skills": [
     {
+      "id": "evaluate-international-speech-contest",
+      "type": "atomic",
+      "version": "0.1.0",
+      "resource_page": "evaluate-international-speech-contest",
+      "requires": [],
+      "recommends": [],
+      "actions": [],
+      "portable_references": [
+        "contest-judging.{lang}.md"
+      ],
+      "input_fields": {
+        "en": [
+          "English contest speech or draft, audience and purpose:",
+          "Timing and evidence available:",
+          "Feedback language:"
+        ],
+        "zh": [
+          "英语参赛演讲或草稿、听众与目的：",
+          "计时和可用证据：",
+          "点评语言："
+        ]
+      }
+    },
+    {
+      "id": "evaluate-humorous-speech-contest",
+      "type": "atomic",
+      "version": "0.1.0",
+      "resource_page": "evaluate-humorous-speech-contest",
+      "requires": [],
+      "recommends": [],
+      "actions": [],
+      "portable_references": [
+        "contest-judging.{lang}.md"
+      ],
+      "input_fields": {
+        "en": [
+          "Humorous entry and any audience evidence:",
+          "Timing and evidence available:",
+          "Feedback language:"
+        ],
+        "zh": [
+          "幽默参赛作品及可用的听众反馈：",
+          "计时和可用证据：",
+          "点评语言："
+        ]
+      }
+    },
+    {
+      "id": "evaluate-table-topics-contest",
+      "type": "atomic",
+      "version": "0.1.0",
+      "resource_page": "evaluate-table-topics-contest",
+      "requires": [],
+      "recommends": [],
+      "actions": [],
+      "portable_references": [
+        "contest-judging.{lang}.md"
+      ],
+      "input_fields": {
+        "en": [
+          "Exact topic and contestant answer:",
+          "Timing and evidence available:",
+          "Feedback language:"
+        ],
+        "zh": [
+          "题目原文及选手回答：",
+          "计时和可用证据：",
+          "点评语言："
+        ]
+      }
+    },
+    {
+      "id": "evaluate-evaluation-contest",
+      "type": "atomic",
+      "version": "0.1.0",
+      "resource_page": "evaluate-evaluation-contest",
+      "requires": [],
+      "recommends": [],
+      "actions": [],
+      "portable_references": [
+        "contest-judging.{lang}.md"
+      ],
+      "input_fields": {
+        "en": [
+          "Contestant's oral evaluation and separate test speech or notes:",
+          "Timing and evidence available:",
+          "Feedback language:"
+        ],
+        "zh": [
+          "参赛者的口头点评，另附目标演讲或笔记：",
+          "计时和可用证据：",
+          "点评语言："
+        ]
+      }
+    },
+    {
       "id": "prepare-successful-club-presentation",
       "type": "journey",
       "version": "0.3.0",
