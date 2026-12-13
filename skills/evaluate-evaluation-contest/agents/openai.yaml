@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evaluation Contest Practice Judge"
+  short_description: "Score my Evaluation Contest rehearsal"
+  default_prompt: "Use $evaluate-evaluation-contest to assess my Evaluation Contest rehearsal with evidence and a separate timing check."

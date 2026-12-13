@@ -1,0 +1,4 @@
+interface:
+  display_name: "Table Topics Contest Practice Judge"
+  short_description: "Score my Table Topics Contest rehearsal"
+  default_prompt: "Use $evaluate-table-topics-contest to assess my Table Topics Contest rehearsal with evidence and a separate timing check."

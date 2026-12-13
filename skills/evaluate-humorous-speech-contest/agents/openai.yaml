@@ -1,0 +1,4 @@
+interface:
+  display_name: "Humorous Speech Contest Practice Judge"
+  short_description: "Score my Humorous Speech Contest rehearsal"
+  default_prompt: "Use $evaluate-humorous-speech-contest to assess my Humorous Speech Contest rehearsal with evidence and a separate timing check."
