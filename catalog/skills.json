@@ -246,6 +246,43 @@
       ]
     },
     {
+      "id": "ttm-ppt-builder",
+      "type": "journey",
+      "version": "0.1.0",
+      "resource_page": "build-a-table-topics-deck",
+      "requires": [],
+      "recommends": [
+        "prepare-topicsmaster-role",
+        "practice-toastmasters-table-topics"
+      ],
+      "actions": [],
+      "native_only_references": [
+        "visual-directions.zh.md",
+        "brand-colors.zh.md",
+        "lessons-learned.zh.md"
+      ],
+      "compatibility": {
+        "en": "The workflow needs Python 3 with python-pptx, write access to an output folder, and a way to open the deck (PowerPoint or LibreOffice) for the visual checks. In a text-only chat the questions, the nine-grid, the visual specification, and the build script can be prepared and reviewed, but the deck is not rendered or inspected, and that limit must be stated. The detailed visual recipes, the brand-colour sheet, and the 22-item pitfalls file are Chinese and ship with the native package only; the portable edition keeps the essential rules inline. Timing rules, club name, date, and the TTM's own name come from the member; nothing is assumed.",
+        "zh": "工作流需要 Python 3 与 python-pptx、可写的输出目录，以及能打开 .pptx 的环境（PowerPoint 或 LibreOffice）做视觉核对。纯文字对话可以准备并审阅问题、九宫格、视觉规格与构建脚本，但不能渲染和检查幻灯片，必须如实说明这一限制。视觉配方、品牌色说明与 22 条踩坑清单为中文，仅随原生技能包分发；便携版把关键规则保留在正文内。计时规则、俱乐部名、日期与 TTM 姓名全部来自用户，不做假设。"
+      },
+      "input_fields": {
+        "en": [
+          "Table Topics theme, plus its English name:",
+          "TTM name exactly as it should appear on the cover:",
+          "Club full name, meeting date, and meeting language (Chinese-primary / English-primary):",
+          "Difficulty tiers and the three scenario column names, or ask me to propose them:",
+          "Timing rules and the output folder:"
+        ],
+        "zh": [
+          "Table Topics 主题，以及英文名：",
+          "封面上要显示的 TTM 姓名（按原文照录）：",
+          "俱乐部全称、会议日期与会议主要语言（中文为主 / 英文为主）：",
+          "难度分级与三个场景列名，或让我提议：",
+          "计时规则与输出目录："
+        ]
+      }
+    },
+    {
       "id": "understand-pathways-project",
       "type": "atomic",
       "version": "0.1.0",

@@ -1,0 +1,4 @@
+interface:
+  display_name: "TTM PPT Builder"
+  short_description: "Build a bilingual Table Topics deck"
+  default_prompt: "Use $ttm-ppt-builder to build my Table Topics Master deck from theme to a checked 14-page slide file."
