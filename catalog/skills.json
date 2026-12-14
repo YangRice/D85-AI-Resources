@@ -647,6 +647,44 @@
       "actions": []
     },
     {
+      "id": "toastmasters-leadership-scenario-coach",
+      "type": "journey",
+      "version": "0.1.0",
+      "resource_page": "turn-leadership-challenges-into-role-practice",
+      "requires": [],
+      "recommends": [
+        "perform-toastmasters-meeting-role",
+        "serve-toastmasters-club-officer"
+      ],
+      "actions": [],
+      "portable_references": [
+        "quick-reference.{lang}.md"
+      ],
+      "native_only_references": [
+        "worked-example.zh.md"
+      ],
+      "compatibility": {
+        "en": "Text-only coaching works with no knowledge base at all: the bundled quick reference carries the role-to-capability tables, the reverse lookup, transfer scenarios, and pitfalls. Reading a member's own Obsidian role cards needs file access to a folder the member names in the session; otherwise answers cite the bundled table and say so. The role names, capability labels, and scenario entries are Chinese-club vocabulary, so non-Chinese output carries bilingual glosses rather than official English terminology. The skill offers a practice direction; it does not assess or certify anyone's capability.",
+        "zh": "纯文字对话即可使用，没有知识库也能完整工作：内嵌速查表包含角色—能力表、能力反查表、迁移场景与避坑清单。读取会员自己的 Obsidian 角色卡需要文件访问权限，路径由会员在本次会话中提供；无法读取时改为依据内嵌速查表并明确说明。角色名、能力标签与场景条目来自中文头马语境，非中文输出附英文对照而非官方英文术语。本技能只给练习方向，不评估也不认证任何人的能力。"
+      },
+      "input_fields": {
+        "en": [
+          "My leadership challenge, with a concrete situation:",
+          "My Toastmasters identity and my role at work or in life:",
+          "The nature of the block (cannot / dare not / not allowed / disagree):",
+          "What I want to see change, and my real constraints (time, willingness to take an office):",
+          "Path to my own role-card knowledge base, if I have one:"
+        ],
+        "zh": [
+          "我的领导力困惑（最好带具体场景）：",
+          "我的头马身份，以及在工作/生活中的角色：",
+          "卡点性质（不会做 / 不敢做 / 没权限 / 不认同）：",
+          "希望看到什么变化，以及现实约束（时间、是否愿意担任官员）：",
+          "我自己的角色卡知识库路径（如果有）："
+        ]
+      }
+    },
+    {
       "id": "establish-mentoring-agreement",
       "type": "atomic",
       "version": "0.1.0",

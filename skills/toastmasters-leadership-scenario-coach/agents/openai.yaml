@@ -1,0 +1,4 @@
+interface:
+  display_name: "Toastmasters Leadership Scenario Coach"
+  short_description: "Turn leadership challenges into role practice"
+  default_prompt: "Use $toastmasters-leadership-scenario-coach to break my leadership challenge into Toastmasters roles I can practise."
